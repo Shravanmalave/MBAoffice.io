@@ -1,0 +1,483 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>MBA Finance Office</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+scroll-behavior:smooth;
+}
+
+body{
+background:#0b1220;
+color:white;
+overflow-x:hidden;
+}
+
+header{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:20px 8%;
+background:rgba(10,20,40,.95);
+backdrop-filter:blur(10px);
+z-index:1000;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:30px;
+font-weight:800;
+color:#00d4ff;
+}
+
+nav ul{
+display:flex;
+gap:25px;
+list-style:none;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+font-weight:500;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00d4ff;
+}
+
+.hero{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+padding:20px;
+background:
+linear-gradient(rgba(0,0,0,.65),rgba(0,0,0,.65)),
+url('https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1600&q=80');
+background-size:cover;
+background-position:center;
+}
+
+.hero-content{
+max-width:900px;
+}
+
+.hero h1{
+font-size:65px;
+margin-bottom:20px;
+}
+
+.hero p{
+font-size:20px;
+margin-bottom:30px;
+line-height:1.7;
+}
+
+.btn{
+display:inline-block;
+padding:15px 35px;
+background:#00d4ff;
+color:#000;
+font-weight:700;
+text-decoration:none;
+border-radius:40px;
+}
+
+section{
+padding:100px 8%;
+}
+
+.section-title{
+font-size:45px;
+text-align:center;
+margin-bottom:50px;
+color:#00d4ff;
+}
+
+.about-box{
+background:#111b31;
+padding:40px;
+border-radius:20px;
+line-height:1.8;
+}
+
+.stats{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.stat{
+background:#111b31;
+padding:40px;
+text-align:center;
+border-radius:20px;
+}
+
+.stat h2{
+font-size:40px;
+color:#00d4ff;
+margin-bottom:10px;
+}
+
+.services{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(280px,1fr));
+gap:25px;
+}
+
+.card{
+background:#111b31;
+padding:30px;
+border-radius:20px;
+transition:.4s;
+}
+
+.card:hover{
+transform:translateY(-10px);
+}
+
+.card h3{
+margin-bottom:15px;
+color:#00d4ff;
+}
+
+.team{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+}
+
+.member{
+background:#111b31;
+padding:30px;
+border-radius:20px;
+text-align:center;
+}
+
+.faq{
+display:grid;
+gap:20px;
+}
+
+.faq-item{
+background:#111b31;
+padding:25px;
+border-radius:15px;
+}
+
+.contact{
+display:grid;
+grid-template-columns:1fr 1fr;
+gap:30px;
+}
+
+.contact-box,
+.contact-form{
+background:#111b31;
+padding:35px;
+border-radius:20px;
+}
+
+input,
+textarea{
+width:100%;
+padding:15px;
+margin-bottom:15px;
+border:none;
+border-radius:10px;
+}
+
+button{
+padding:15px;
+width:100%;
+border:none;
+border-radius:10px;
+background:#00d4ff;
+font-weight:700;
+cursor:pointer;
+}
+
+footer{
+background:#09101f;
+padding:40px;
+text-align:center;
+}
+
+footer h3{
+color:#00d4ff;
+margin-bottom:10px;
+}
+
+@media(max-width:900px){
+
+.hero h1{
+font-size:40px;
+}
+
+.contact{
+grid-template-columns:1fr;
+}
+
+nav ul{
+display:none;
+}
+
+}
+
+</style>
+</head>
+<body>
+
+<header>
+
+<nav>
+
+<div class="logo">MBA Finance Office</div>
+
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#services">Services</a></li>
+<li><a href="#team">Team</a></li>
+<li><a href="#faq">FAQ</a></li>
+<li><a href="#contact">Contact</a></li>
+</ul>
+
+</nav>
+
+</header>
+
+<section class="hero" id="home">
+
+<div class="hero-content">
+
+<h1>MBA Finance Office</h1>
+
+<p>
+Professional financial consultancy, recovery support,
+documentation guidance, collection management,
+customer communication support and business finance solutions.
+</p>
+
+<a href="#contact" class="btn">Contact Us</a>
+
+</div>
+
+</section>
+
+<section id="about">
+
+<h2 class="section-title">About Us</h2>
+
+<div class="about-box">
+
+<p>
+
+MBA Finance Office is dedicated to providing professional
+financial support services, consultation, client coordination,
+documentation assistance and business finance guidance.
+
+</p>
+
+<br>
+
+<p>
+
+Owner: <strong>Shravan Malave</strong><br>
+Contact Number: <strong>8668910101</strong>
+
+</p>
+
+</div>
+
+</section>
+
+<section>
+
+<h2 class="section-title">Our Statistics</h2>
+
+<div class="stats">
+
+<div class="stat">
+<h2>500+</h2>
+<p>Happy Clients</p>
+</div>
+
+<div class="stat">
+<h2>1200+</h2>
+<p>Cases Handled</p>
+</div>
+
+<div class="stat">
+<h2>5+</h2>
+<p>Years Experience</p>
+</div>
+
+<div class="stat">
+<h2>24/7</h2>
+<p>Customer Support</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="services">
+
+<h2 class="section-title">Services</h2>
+
+<div class="services">
+
+<div class="card">
+<h3>Financial Consultation</h3>
+<p>Professional financial guidance and planning support.</p>
+</div>
+
+<div class="card">
+<h3>Documentation Support</h3>
+<p>Assistance with business and finance related documentation.</p>
+</div>
+
+<div class="card">
+<h3>Client Coordination</h3>
+<p>Efficient communication and client management services.</p>
+</div>
+
+<div class="card">
+<h3>Collection Support</h3>
+<p>Structured follow-up and recovery process assistance.</p>
+</div>
+
+<div class="card">
+<h3>Business Finance Guidance</h3>
+<p>Solutions for growing businesses and entrepreneurs.</p>
+</div>
+
+<div class="card">
+<h3>Customer Relationship Services</h3>
+<p>Improving client engagement and service quality.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="team">
+
+<h2 class="section-title">Our Team</h2>
+
+<div class="team">
+
+<div class="member">
+<h3>Shravan Malave</h3>
+<p>Owner & Founder</p>
+</div>
+
+<div class="member">
+<h3>Finance Executive</h3>
+<p>Client Support Department</p>
+</div>
+
+<div class="member">
+<h3>Operations Manager</h3>
+<p>Business Operations</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="faq">
+
+<h2 class="section-title">Frequently Asked Questions</h2>
+
+<div class="faq">
+
+<div class="faq-item">
+<h3>What services do you provide?</h3>
+<p>Financial consultation, coordination, support and business guidance.</p>
+</div>
+
+<div class="faq-item">
+<h3>How can I contact you?</h3>
+<p>You can call us directly at 8668910101.</p>
+</div>
+
+<div class="faq-item">
+<h3>Do you provide business finance guidance?</h3>
+<p>Yes, we assist clients with financial planning and guidance.</p>
+</div>
+
+</div>
+
+</section>
+
+<section id="contact">
+
+<h2 class="section-title">Contact Us</h2>
+
+<div class="contact">
+
+<div class="contact-box">
+
+<h3>Office Information</h3>
+
+<br>
+
+<p><strong>Company:</strong> MBA Finance Office</p>
+<p><strong>Owner:</strong> Shravan Malave</p>
+<p><strong>Phone:</strong> 8668910101</p>
+
+</div>
+
+<div class="contact-form">
+
+<input type="text" placeholder="Your Name">
+
+<input type="email" placeholder="Email Address">
+
+<textarea rows="6" placeholder="Your Message"></textarea>
+
+<button>Send Message</button>
+
+</div>
+
+</div>
+
+</section>
+
+<footer>
+
+<h3>MBA Finance Office</h3>
+
+<p>Owner: Shravan Malave</p>
+
+<p>Contact: 8668910101</p>
+
+<p>© 2026 All Rights Reserved</p>
+
+</footer>
+
+</body>
+</html>
